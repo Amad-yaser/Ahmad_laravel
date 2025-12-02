@@ -1,3 +1,50 @@
+# Ahmad Laravel API – User Management System
+
+This project is a backend API built with the Laravel framework. It provides a complete user management system with the following features:
+
+## Core Features
+
+- **User Registration:** With full data validation.
+- **User Login:** Using Laravel Sanctum for token-based authentication.
+- **User Listing:** Accessible with proper role permissions.
+- **User Update and Deletion:** Via dedicated API endpoints.
+- **Data Validation:**
+  - All fields are required.
+  - Email must be in valid format.
+  - Password and confirmation must match.
+  - Password must be at least 8 characters, include a number and an uppercase letter.
+- **Role Management:** Two roles – User and Admin.
+- **Database:** MySQL is used for data storage.
+
+## Installation & Setup
+
+```bash
+git clone https://github.com/username/Ahmad_laravel.git
+cd Ahmad_laravel
+cp .env.example .env
+composer install
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
